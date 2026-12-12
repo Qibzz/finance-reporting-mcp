@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #14532d;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #166534;
+  --color-on-primary-container: #bbf7d0;
+  --color-secondary: #16a34a;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #86efac;
+  --color-on-secondary-container: #14532d;
+  --color-background: #f0fdf4;
+  --color-on-background: #0f1f14;
+  --color-surface: #f0fdf4;
+  --color-on-surface: #0f1f14;
+  --color-surface-variant: #dcfce7;
+  --color-on-surface-variant: #374151;
+  --color-outline: #6b7280;
+  --color-outline-variant: #d1fae5;
+  --color-surface-container-low: #e8f5e9;
+  --color-surface-container: #dcfce7;
+  --color-surface-container-high: #bbf7d0;
+  --color-surface-container-highest: #a7f3d0;
+  --color-surface-container-lowest: #ffffff;
+  --color-error: #dc2626;
+  --color-error-container: #fee2e2;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #7f1d1d;
+  --color-income: #16a34a;
+  --color-expense: #dc2626;
+
+  --font-inter: var(--font-inter);
+
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-inter;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
